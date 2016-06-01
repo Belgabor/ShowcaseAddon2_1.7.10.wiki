@@ -32,3 +32,4 @@ You can add translations for the name of the shop cards in the `lang` folder. Th
 
     item.defeatedcrow.shopcard.myshop.name=My Fabulous Shop Card
 
+You can also add translations for the shop name. To do this, set the `name` property in you shop's `cfg` file to a translation moniker (e.g. `myshops.myshop.name`) and define it in the `lang` file. Technically you could also use the name there, but that may case issues elsewhere. Note that if you do this you'll also want to set a translation for the shop card as the default card name is based on the `name` property in the config file.
